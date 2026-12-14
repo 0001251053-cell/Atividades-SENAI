@@ -1,2 +1,2 @@
-# Atividades-SENAI
-Atividades realizadas na UC programação de aplicativos
+# atividade-senai
+atividades realizadas na materia de aplicativo
